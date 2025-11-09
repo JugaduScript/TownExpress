@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <title>TownExpress — Deliver Anything, Anytime</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="theme-color" content="#0ea5e9" />
+    <link rel="icon" href="assets/logo.jpg" />
+    <link rel="stylesheet" href="css/style.css" />
+  </head>
+  <body class="te-root">
+    <header class="te-header container">
+      <a href="index.html" class="te-brand">
+        <img src="assets/logo.jpg" alt="TownExpress logo" class="te-logo" />
+        <span class="te-brand-name">TownExpress</span>
+      </a>
+      <nav class="te-nav">
+        <a href="index.html" class="te-link is-active">Home</a>
+        <a href="order.html" class="te-link">Order</a>
+        <a href="track.html" class="te-link">Track</a>
+        <a href="partner.html" class="te-link">Partners</a>
+        <a href="admin.html" class="te-link">Admin</a>
+      </nav>
+    </header>
+
+    <main class="container te-hero">
+      <section class="te-hero-content">
+        <h1 class="te-title text-balance">
+          Deliver Anything, Anytime, Anywhere in Your Town!
+        </h1>
+        <p class="te-subtitle text-pretty">
+          Local deliveries made easy — food, groceries, medicines, or parcels.
+          Fast, reliable, and budget-friendly.
+        </p>
+        <div class="te-cta">
+          <button id="btnOrderNow" class="btn btn-primary">Order Now</button>
+          <button id="btnBecomePartner" class="btn btn-outline">Become a Partner</button>
+        </div>
+        <ul class="te-benefits">
+          <li>• Transparent pricing</li>
+          <li>• Live order tracking</li>
+          <li>• Trusted local partners</li>
+        </ul>
+      </section>
+      <aside class="te-hero-art">
+        <img
+          src="assets/delivery-bg.jpg"
+          alt="Delivery illustration"
+          class="te-hero-img"
+        />
+      </aside>
+    </main>
+
+    <section class="container te-about">
+      <h2 class="te-section-title">How it works</h2>
+      <div class="te-steps">
+        <div class="card step">
+          <img src="assets/icons/location.jpg" alt="Pick up icon" class="icon-24" />
+          <h3>Select</h3>
+          <p>Choose what to deliver and set pickup & drop addresses.</p>
+        </div>
+        <div class="card step">
+          <img src="assets/icons/bike.jpg" alt="Rider icon" class="icon-24" />
+          <h3>We Pick</h3>
+          <p>Nearby partners accept your task and pick up the item.</p>
+        </div>
+        <div class="card step">
+          <img src="assets/icons/location.jpg" alt="Track icon" class="icon-24" />
+          <h3>Track</h3>
+          <p>Follow your order live from pickup to doorstep.</p>
+        </div>
+      </div>
+    </section>
+
+    <footer class="te-footer">
+      <div class="container te-footer-inner">
+        <div class="te-footer-brand">
+          <img src="assets/logo.jpg" class="te-logo sm" alt="TownExpress logo" />
+          <span>TownExpress</span>
+        </div>
+        <div class="te-footer-links">
+          <a href="#">Privacy</a>
+          <a href="#">Terms</a>
+          <a href="mailto:support@townexpress.local">Contact</a>
+        </div>
+        <p class="te-copy">© <span id="year"></span> TownExpress</p>
+      </div>
+    </footer>
+
+    <script src="js/main.js" defer></script>
+  </body>
+</html>

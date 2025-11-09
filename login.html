@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Login • TownExpress</title>
+    <link rel="stylesheet" href="css/style.css" />
+  </head>
+  <body class="te-root auth-page">
+    <main class="auth-container">
+      <section class="auth-card" aria-labelledby="login-title">
+        <header class="auth-header">
+          <img src="assets/logo.jpg" alt="TownExpress logo" class="auth-logo" />
+          <h1 id="login-title" class="te-title">Welcome back</h1>
+          <p class="muted">Sign in to continue</p>
+        </header>
+
+        <form id="loginForm" class="form" novalidate>
+          <div class="field">
+            <label for="email">Email</label>
+            <input id="email" name="email" type="email" class="input" placeholder="you@example.com" required />
+          </div>
+          <div class="field">
+            <label for="password">Password</label>
+            <input id="password" name="password" type="password" class="input" placeholder="••••••••" minlength="6" required />
+          </div>
+          <button type="submit" class="btn btn-primary w-full">Sign In</button>
+          <p class="muted small center" style="text-align:center;margin:10px 0 0;">
+            Don’t have an account?
+            <a href="register.html" class="link">Create one</a>
+          </p>
+          <div id="loginError" class="error" role="alert" aria-live="polite"></div>
+        </form>
+      </section>
+    </main>
+    <script src="js/auth.js"></script>
+  </body>
+</html>

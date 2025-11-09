@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <title>Partner Portal — TownExpress</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <link rel="icon" href="assets/logo.jpg" />
+    <link rel="stylesheet" href="css/style.css" />
+  </head>
+  <body class="te-root">
+    <header class="te-header container">
+      <a href="index.html" class="te-brand">
+        <img src="assets/logo.jpg" alt="TownExpress logo" class="te-logo" />
+        <span class="te-brand-name">TownExpress</span>
+      </a>
+      <nav class="te-nav">
+        <a href="index.html" class="te-link">Home</a>
+        <a href="order.html" class="te-link">Order</a>
+        <a href="track.html" class="te-link">Track</a>
+        <a href="partner.html" class="te-link is-active">Partners</a>
+        <a href="admin.html" class="te-link">Admin</a>
+      </nav>
+    </header>
+
+    <main class="container te-page">
+      <h1 class="te-section-title">Delivery Partner</h1>
+
+      <section class="card te-tabs">
+        <div class="te-tab-head">
+          <button class="te-tab is-active" data-tab="login">Login</button>
+          <button class="te-tab" data-tab="signup">Sign Up</button>
+        </div>
+
+        <div class="te-tab-panels">
+          <form id="loginForm" class="te-form" data-panel="login">
+            <div class="grid-2">
+              <div class="field">
+                <label for="loginEmail">Email</label>
+                <input id="loginEmail" type="email" required />
+              </div>
+              <div class="field">
+                <label for="loginPassword">Password</label>
+                <input id="loginPassword" type="password" required />
+              </div>
+            </div>
+            <div class="te-actions">
+              <button type="submit" class="btn btn-primary">Login</button>
+            </div>
+          </form>
+
+          <form id="signupForm" class="te-form hidden" data-panel="signup">
+            <div class="grid-2">
+              <div class="field">
+                <label for="name">Full Name</label>
+                <input id="name" type="text" required />
+              </div>
+              <div class="field">
+                <label for="email">Email</label>
+                <input id="email" type="email" required />
+              </div>
+              <div class="field">
+                <label for="phone">Phone</label>
+                <input id="phone" type="tel" required />
+              </div>
+              <div class="field">
+                <label for="password">Password</label>
+                <input id="password" type="password" minlength="4" required />
+              </div>
+            </div>
+            <div class="te-actions">
+              <button type="submit" class="btn btn-primary">Create Account</button>
+            </div>
+          </form>
+        </div>
+      </section>
+
+      <section id="partnerApp" class="card hidden">
+        <div class="te-partner-head">
+          <div>
+            <h2>Welcome, <span id="pName">Partner</span></h2>
+            <p class="muted">Status: <span class="te-badge" id="pStatus">Offline</span></p>
+          </div>
+          <div class="te-actions">
+            <button id="btnToggleOnline" class="btn btn-accent">Go Online</button>
+            <button id="btnLogout" class="btn btn-outline">Logout</button>
+          </div>
+        </div>
+
+        <div class="grid-2">
+          <div class="card">
+            <h3>Available Orders</h3>
+            <ul id="availableOrders" class="list"></ul>
+          </div>
+          <div class="card">
+            <h3>My Active Orders</h3>
+            <ul id="myOrders" class="list"></ul>
+          </div>
+        </div>
+
+        <div class="card te-earnings">
+          <h3>Earnings</h3>
+          <p>Total: <strong>₹<span id="pEarnings">0</span></strong></p>
+        </div>
+      </section>
+    </main>
+
+    <footer class="te-footer">
+      <div class="container te-footer-inner">
+        <div class="te-footer-brand">
+          <img src="assets/logo.jpg" class="te-logo sm" alt="TownExpress logo" />
+          <span>TownExpress</span>
+        </div>
+        <p class="te-copy">© <span id="year"></span> TownExpress</p>
+      </div>
+    </footer>
+
+    <script src="js/partner.js" defer></script>
+  </body>
+</html>

@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <title>Place an Order — TownExpress</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <link rel="icon" href="assets/logo.jpg" />
+    <link rel="stylesheet" href="css/style.css" />
+  </head>
+  <body class="te-root">
+    <header class="te-header container">
+      <a href="index.html" class="te-brand">
+        <img src="assets/logo.jpg" alt="TownExpress logo" class="te-logo" />
+        <span class="te-brand-name">TownExpress</span>
+      </a>
+      <nav class="te-nav">
+        <a href="index.html" class="te-link">Home</a>
+        <a href="order.html" class="te-link is-active">Order</a>
+        <a href="track.html" class="te-link">Track</a>
+        <a href="partner.html" class="te-link">Partners</a>
+        <a href="admin.html" class="te-link">Admin</a>
+      </nav>
+    </header>
+
+    <main class="container te-page">
+      <h1 class="te-section-title">Create Your Order</h1>
+
+      <form id="orderForm" class="card te-form" novalidate>
+        <div class="grid-2">
+          <div class="field">
+            <label for="category">Category</label>
+            <select id="category" required>
+              <option value="">Select</option>
+              <option>Food</option>
+              <option>Grocery</option>
+              <option>Medicine</option>
+              <option>Parcel</option>
+            </select>
+            <small class="hint">What are you sending?</small>
+          </div>
+
+          <div class="field">
+            <label for="price">Item Price (₹)</label>
+            <input id="price" type="number" min="1" step="1" placeholder="e.g., 120" required />
+            <small class="hint">Estimated item price</small>
+          </div>
+
+          <div class="field">
+            <label for="store">Pickup / Store Name</label>
+            <input id="store" type="text" placeholder="e.g., Joe's Deli" required />
+            <small class="hint">Where to pick up from</small>
+          </div>
+
+          <div class="field">
+            <label for="address">Delivery Address</label>
+            <input id="address" type="text" placeholder="e.g., 221B Baker Street" required />
+            <small class="hint">Where to deliver</small>
+          </div>
+
+          <div class="field">
+            <label for="distance">Distance Range</label>
+            <select id="distance" required>
+              <option value="">Select distance</option>
+              <option value="0.5-1">0.5–1 km (Free)</option>
+              <option value="1.2-3">1.2–3 km (₹30)</option>
+              <option value="5-10">5–10 km (₹50)</option>
+            </select>
+            <small class="hint">Simulated GPS range</small>
+          </div>
+
+          <div class="field">
+            <label for="notes">Notes (optional)</label>
+            <input id="notes" type="text" placeholder="e.g., no contact delivery" />
+          </div>
+        </div>
+
+        <div class="te-actions">
+          <button type="submit" class="btn btn-primary">Place Order</button>
+          <a class="btn btn-outline" href="index.html">Cancel</a>
+        </div>
+      </form>
+
+      <section id="summary" class="card te-summary hidden" aria-live="polite">
+        <h2>Order Summary</h2>
+        <div class="te-summary-row"><span>Order Price</span><strong id="sumPrice">₹0</strong></div>
+        <div class="te-summary-row"><span>Additional Charge</span><strong id="sumExtra">₹0</strong></div>
+        <div class="te-summary-row"><span>Handling Charge</span><strong id="sumHandling">₹0</strong></div>
+        <div class="te-summary-row"><span>Delivery Fee</span><strong id="sumDelivery">₹0</strong></div>
+        <hr />
+        <div class="te-summary-row total"><span>Total</span><strong id="sumTotal">₹0</strong></div>
+        <div class="te-summary-cta">
+          <button id="btnTrack" class="btn btn-accent hidden">Track Order</button>
+        </div>
+        <p id="orderIdLine" class="muted"></p>
+      </section>
+    </main>
+
+    <footer class="te-footer">
+      <div class="container te-footer-inner">
+        <div class="te-footer-brand">
+          <img src="assets/logo.jpg" class="te-logo sm" alt="TownExpress logo" />
+          <span>TownExpress</span>
+        </div>
+        <p class="te-copy">© <span id="year"></span> TownExpress</p>
+      </div>
+    </footer>
+
+    <script src="js/order.js" defer></script>
+  </body>
+</html>

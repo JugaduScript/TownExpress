@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <title>Track Order — TownExpress</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <link rel="icon" href="assets/logo.jpg" />
+    <link rel="stylesheet" href="css/style.css" />
+  </head>
+  <body class="te-root">
+    <header class="te-header container">
+      <a href="index.html" class="te-brand">
+        <img src="assets/logo.jpg" alt="TownExpress logo" class="te-logo" />
+        <span class="te-brand-name">TownExpress</span>
+      </a>
+      <nav class="te-nav">
+        <a href="index.html" class="te-link">Home</a>
+        <a href="order.html" class="te-link">Order</a>
+        <a href="track.html" class="te-link is-active">Track</a>
+        <a href="partner.html" class="te-link">Partners</a>
+        <a href="admin.html" class="te-link">Admin</a>
+      </nav>
+    </header>
+
+    <main class="container te-page">
+      <h1 class="te-section-title">Track Your Order</h1>
+
+      <section class="card te-form">
+        <div class="field">
+          <label for="trackId">Order ID</label>
+          <input id="trackId" type="text" placeholder="e.g., TEX-173945..." />
+          <small class="hint">Enter the Order ID shown after placing an order</small>
+        </div>
+        <div class="te-actions">
+          <button id="btnLoad" class="btn btn-primary">Load Order</button>
+          <button id="btnUseRecent" class="btn btn-outline">Use Most Recent</button>
+        </div>
+      </section>
+
+      <section id="trackArea" class="card te-track hidden" aria-live="polite">
+        <div class="te-track-head">
+          <div>
+            <h2 id="trackTitle">Order: —</h2>
+            <p class="muted" id="trackMeta">—</p>
+          </div>
+          <div class="te-status">
+            <span class="te-badge" id="statusBadge">—</span>
+          </div>
+        </div>
+
+        <div class="te-progress">
+          <div class="te-progress-bar" id="progressBar"></div>
+        </div>
+
+        <div class="te-map">
+          <div class="te-map-path"></div>
+          <img src="assets/icons/bike.jpg" alt="Courier" class="te-courier" id="courier" />
+        </div>
+
+        <div class="te-actions">
+          <button id="btnStart" class="btn btn-accent">Start Tracking</button>
+          <button id="btnReset" class="btn btn-outline">Reset</button>
+        </div>
+      </section>
+    </main>
+
+    <footer class="te-footer">
+      <div class="container te-footer-inner">
+        <div class="te-footer-brand">
+          <img src="assets/logo.jpg" class="te-logo sm" alt="TownExpress logo" />
+          <span>TownExpress</span>
+        </div>
+        <p class="te-copy">© <span id="year"></span> TownExpress</p>
+      </div>
+    </footer>
+
+    <script src="js/track.js" defer></script>
+  </body>
+</html>

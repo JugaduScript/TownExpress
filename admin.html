@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <title>Admin — TownExpress</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <link rel="icon" href="assets/logo.jpg" />
+    <link rel="stylesheet" href="css/style.css" />
+  </head>
+  <body class="te-root">
+    <header class="te-header container">
+      <a href="index.html" class="te-brand">
+        <img src="assets/logo.jpg" alt="TownExpress logo" class="te-logo" />
+        <span class="te-brand-name">TownExpress</span>
+      </a>
+      <nav class="te-nav">
+        <a href="index.html" class="te-link">Home</a>
+        <a href="order.html" class="te-link">Order</a>
+        <a href="track.html" class="te-link">Track</a>
+        <a href="partner.html" class="te-link">Partners</a>
+        <a href="admin.html" class="te-link is-active">Admin</a>
+      </nav>
+    </header>
+
+    <main class="container te-page">
+      <h1 class="te-section-title">Local Admin Panel</h1>
+
+      <section id="adminAuth" class="card te-form">
+        <div class="field">
+          <label for="adminPass">Enter Admin Password</label>
+          <input id="adminPass" type="password" placeholder="admin123" />
+        </div>
+        <div class="te-actions">
+          <button id="btnAdminLogin" class="btn btn-primary">Login</button>
+        </div>
+      </section>
+
+      <section id="adminApp" class="hidden">
+        <div class="grid-2">
+          <div class="card">
+            <div class="te-card-head">
+              <h2>Orders</h2>
+              <button id="btnRefresh" class="btn btn-outline sm">Refresh</button>
+            </div>
+            <table class="te-table">
+              <thead>
+                <tr>
+                  <th>ID</th>
+                  <th>Price</th>
+                  <th>Status</th>
+                  <th>Partner</th>
+                  <th>Assign</th>
+                  <th>Advance</th>
+                </tr>
+              </thead>
+              <tbody id="ordersTbody"></tbody>
+            </table>
+          </div>
+
+          <div class="card">
+            <div class="te-card-head">
+              <h2>Partners</h2>
+              <button id="btnSeedPartners" class="btn btn-outline sm">Seed Sample</button>
+            </div>
+            <table class="te-table">
+              <thead>
+                <tr>
+                  <th>Name</th>
+                  <th>Email</th>
+                  <th>Phone</th>
+                  <th>Earnings</th>
+                  <th>Remove</th>
+                </tr>
+              </thead>
+              <tbody id="partnersTbody"></tbody>
+            </table>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="te-footer">
+      <div class="container te-footer-inner">
+        <div class="te-footer-brand">
+          <img src="assets/logo.jpg" class="te-logo sm" alt="TownExpress logo" />
+          <span>TownExpress</span>
+        </div>
+        <p class="te-copy">© <span id="year"></span> TownExpress</p>
+      </div>
+    </footer>
+
+    <script src="js/admin.js" defer></script>
+  </body>
+</html>
